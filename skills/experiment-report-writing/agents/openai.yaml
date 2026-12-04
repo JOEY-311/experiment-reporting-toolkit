@@ -1,0 +1,4 @@
+interface:
+  display_name: "实验报告撰写"
+  short_description: "把实验设计、对照数据和研究结论整理成清楚易读的中文实验报告"
+  default_prompt: "用 $experiment-report-writing 根据实验方案和结果撰写中文实验报告。"
